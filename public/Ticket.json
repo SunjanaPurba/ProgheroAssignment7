@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "number": "1001",
+    "description": "Customer unable to log into the portal.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-10T09:24:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment Failed",
+    "number": "1002",
+    "description": "Payment not processing via credit card.",
+    "customer": "Bob Smith",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-09-11T14:12:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Password Reset",
+    "number": "1003",
+    "description": "Requested password reset link not received.",
+    "customer": "Charlie Davis",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-12T08:45:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Slow Website",
+    "number": "1004",
+    "description": "Website loading slowly for multiple users.",
+    "customer": "Diana Lee",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-12T17:30:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Feature Request",
+    "number": "1005",
+    "description": "Customer requested a dark mode option.",
+    "customer": "Ethan Brown",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-13T11:05:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Invoice Error",
+    "number": "1006",
+    "description": "Incorrect amount displayed on invoice.",
+    "customer": "Fiona Green",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-14T10:15:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Crash",
+    "number": "1007",
+    "description": "App crashes when opening settings page.",
+    "customer": "George Hall",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-15T07:50:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Email Notification Issue",
+    "number": "1008",
+    "description": "Customer not receiving email updates for tickets.",
+    "customer": "Hannah Kim",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-16T09:22:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Bug in Dashboard",
+    "number": "1009",
+    "description": "Graphs not displaying properly in analytics dashboard.",
+    "customer": "Ian Martinez",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-17T15:40:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Account Suspension",
+    "number": "1010",
+    "description": "Account wrongly suspended for unusual activity.",
+    "customer": "Jane Lopez",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-18T13:00:00Z"
+  },
+  {
+    "id": 11,
+    "title": "UI Alignment Issue",
+    "number": "1011",
+    "description": "Buttons overlapping on smaller screens.",
+    "customer": "Kevin Parker",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-19T10:10:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Refund Request",
+    "number": "1012",
+    "description": "Customer requesting refund for duplicate charge.",
+    "customer": "Linda Scott",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-09-20T08:55:00Z"
+  },
+  {
+    "id": 13,
+    "title": "Two-Factor Authentication Error",
+    "number": "1013",
+    "description": "Users unable to receive 2FA verification codes.",
+    "customer": "Michael Turner",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-21T12:40:00Z"
+  },
+  {
+    "id": 14,
+    "title": "Report Export Failure",
+    "number": "1014",
+    "description": "Exported reports generate blank PDF files.",
+    "customer": "Nina Patel",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-22T16:25:00Z"
+  },
+  {
+    "id": 15,
+    "title": "Notification Delay",
+    "number": "1015",
+    "description": "Push notifications delayed by several hours.",
+    "customer": "Oscar White",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-23T09:10:00Z"
+  },
+  {
+    "id": 16,
+    "title": "Search Function Not Working",
+    "number": "1016",
+    "description": "Search bar returns no results even for valid queries.",
+    "customer": "Paula Young",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-24T14:55:00Z"
+  }
+]
